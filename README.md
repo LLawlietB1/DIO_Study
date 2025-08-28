@@ -1,4 +1,4 @@
-<h1 align="center">Aglomerado de estudo Lógica de programação C#</h1>
+<h1 align="center">Aglomerado de estudo: Lógica de programação C#</h1>
 
 <p align="center">O projeto em questão tem por objetivo treinar e utilizar técnicas aprendidas na plataforma DIO para lógica de programação com C#.</p>
 
