@@ -1,0 +1,14 @@
+E:\Lucas\Estudos\ConceitosC#\DIO\DIOStudy\bin\Debug\net8.0\DIOStudy.exe
+E:\Lucas\Estudos\ConceitosC#\DIO\DIOStudy\bin\Debug\net8.0\DIOStudy.deps.json
+E:\Lucas\Estudos\ConceitosC#\DIO\DIOStudy\bin\Debug\net8.0\DIOStudy.runtimeconfig.json
+E:\Lucas\Estudos\ConceitosC#\DIO\DIOStudy\bin\Debug\net8.0\DIOStudy.dll
+E:\Lucas\Estudos\ConceitosC#\DIO\DIOStudy\bin\Debug\net8.0\DIOStudy.pdb
+E:\Lucas\Estudos\ConceitosC#\DIO\DIOStudy\obj\Debug\net8.0\DIOStudy.GeneratedMSBuildEditorConfig.editorconfig
+E:\Lucas\Estudos\ConceitosC#\DIO\DIOStudy\obj\Debug\net8.0\DIOStudy.AssemblyInfoInputs.cache
+E:\Lucas\Estudos\ConceitosC#\DIO\DIOStudy\obj\Debug\net8.0\DIOStudy.AssemblyInfo.cs
+E:\Lucas\Estudos\ConceitosC#\DIO\DIOStudy\obj\Debug\net8.0\DIOStudy.csproj.CoreCompileInputs.cache
+E:\Lucas\Estudos\ConceitosC#\DIO\DIOStudy\obj\Debug\net8.0\DIOStudy.dll
+E:\Lucas\Estudos\ConceitosC#\DIO\DIOStudy\obj\Debug\net8.0\refint\DIOStudy.dll
+E:\Lucas\Estudos\ConceitosC#\DIO\DIOStudy\obj\Debug\net8.0\DIOStudy.pdb
+E:\Lucas\Estudos\ConceitosC#\DIO\DIOStudy\obj\Debug\net8.0\DIOStudy.genruntimeconfig.cache
+E:\Lucas\Estudos\ConceitosC#\DIO\DIOStudy\obj\Debug\net8.0\ref\DIOStudy.dll
